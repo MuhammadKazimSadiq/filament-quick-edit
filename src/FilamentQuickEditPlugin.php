@@ -1,15 +1,15 @@
 <?php
 
-namespace VendorName\Skeleton;
+namespace MuhammadKazimSadiq\FilamentQuickEdit;
 
 use Filament\Contracts\Plugin;
 use Filament\Panel;
 
-class SkeletonPlugin implements Plugin
+class FilamentQuickEditPlugin implements Plugin
 {
     public function getId(): string
     {
-        return 'skeleton';
+        return 'filament-quick-edit';
     }
 
     public function register(Panel $panel): void
