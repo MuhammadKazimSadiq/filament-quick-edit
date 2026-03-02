@@ -83,7 +83,6 @@ Please review [our security policy](.github/SECURITY.md) on how to report securi
 ## Credits
 
 - [Muhammad Kazim](https://github.com/MuhammadKazimSadiq)
-- [All Contributors](../../contributors)
 
 ## License
 
