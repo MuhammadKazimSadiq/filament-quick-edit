@@ -7,9 +7,9 @@ use Filament\Support\Facades\FilamentAsset;
 use Filament\Support\Facades\FilamentIcon;
 use Illuminate\Filesystem\Filesystem;
 use Livewire\Features\SupportTesting\Testable;
+use MuhammadKazimSadiq\FilamentQuickEdit\Testing\TestsFilamentQuickEdit;
 use Spatie\LaravelPackageTools\Package;
 use Spatie\LaravelPackageTools\PackageServiceProvider;
-use MuhammadKazimSadiq\FilamentQuickEdit\Testing\TestsFilamentQuickEdit;
 
 class FilamentQuickEditServiceProvider extends PackageServiceProvider
 {

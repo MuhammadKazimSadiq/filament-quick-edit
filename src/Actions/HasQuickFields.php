@@ -7,7 +7,9 @@ use Filament\Forms\Components\Field;
 trait HasQuickFields
 {
     protected array $selectedFields = [];
+
     protected array $excludedFields = [];
+
     protected bool $onlyRequiredFields = false;
 
     public function selectFields(array $fields): static
@@ -60,11 +62,11 @@ trait HasQuickFields
 
                     $shouldKeep = false;
 
-                    if (empty($selectedFields) && !$onlyRequiredFields) {
+                    if (empty($selectedFields) && ! $onlyRequiredFields) {
                         $shouldKeep = true;
                     }
 
-                    if (!empty($selectedFields) && in_array($name, $selectedFields)) {
+                    if (! empty($selectedFields) && in_array($name, $selectedFields)) {
                         $shouldKeep = true;
                     }
 
@@ -72,7 +74,7 @@ trait HasQuickFields
                         $shouldKeep = true;
                     }
 
-                    if (!empty($excludedFields) && in_array($name, $excludedFields)) {
+                    if (! empty($excludedFields) && in_array($name, $excludedFields)) {
                         $shouldKeep = false;
                     }
 
